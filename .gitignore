@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# FluidX3D build artifacts
+FluidX3D/bin/
+FluidX3D/x64/
+FluidX3D/.vs/
+FluidX3D/Debug/
+FluidX3D/Release/
+FluidX3D/*.user
+
+# Output data (large files)
+output/vtk/
+output/usd/*.usda
+output/usd/*.usdc
+output/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store

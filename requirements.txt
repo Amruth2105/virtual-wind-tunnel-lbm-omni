@@ -1,0 +1,8 @@
+numpy>=1.24
+vtk>=9.3
+usd-core>=24.0
+pyvista>=0.43
+pyyaml>=6.0
+matplotlib>=3.7
+tqdm>=4.65
+numpy-stl>=3.0

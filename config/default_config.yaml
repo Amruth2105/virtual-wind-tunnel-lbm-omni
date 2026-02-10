@@ -1,0 +1,35 @@
+tunnel:
+  name: "Virtual Wind Tunnel"
+
+simulation:
+  vram_mb: 2000                   # GPU VRAM budget in MB
+  reynolds: 100000                # Reynolds number
+  lattice_velocity: 0.075         # Lattice-unit freestream velocity (keep < 0.1)
+  total_time_seconds: 0.5         # Physical simulation time [s]
+  vtk_export_interval: 500        # Export VTK every N LBM steps
+
+geometry:
+  stl_file: "sphere.stl"         # STL file name (placed in FluidX3D/stl/)
+  box_scale: 6.0                  # Domain size = box_scale x model characteristic length
+  characteristic_length: 0.1      # Model characteristic length [m] (e.g. diameter)
+
+physics:
+  si_velocity: 60.0               # Freestream velocity [m/s]
+  si_viscosity: 1.48e-5           # Kinematic viscosity [m^2/s] (air at ~20C)
+  si_density: 1.225               # Fluid density [kg/m^3] (air at STP)
+
+visualization:
+  streamlines: true
+  n_streamlines: 50
+  isosurfaces: true
+  q_criterion_threshold: 0.001   # Q-criterion iso value for vortex viz
+  slice_planes:
+    - "xz_mid"                    # Side view slice
+    - "xy_mid"                    # Top view slice
+  colormap: "turbo"
+  
+output:
+  vtk_dir: "output/vtk"
+  usd_dir: "output/usd"
+  usd_filename: "wind_tunnel_scene.usda"
+  force_csv: "output/force_history.csv"
